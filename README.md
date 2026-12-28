@@ -1,4 +1,4 @@
-# "To Do List | Next.js e Testes Unitários
+# To Do List | Next.js e Testes Unitários
 
 ## Sobre o projeto
 
@@ -127,4 +127,4 @@ npm run test:coverage
 
 Durante o desenvolvimento deste projeto, pude praticar a separação de responsabilidades entre componentes no Next.js e compreender como os testes automatizados podem ajudar a identificar erros e verificar o comportamento de uma aplicação React.
 
-Como o objetivo principal da atividade é a prática de testes unitários, os dados são simulados e as tarefas adicionadas não são persistidas após o recarregamento da página."
+Como o objetivo principal da atividade é a prática de testes unitários, os dados são simulados e as tarefas adicionadas não são persistidas após o recarregamento da página.
